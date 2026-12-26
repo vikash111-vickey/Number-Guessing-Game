@@ -1,4 +1,3 @@
-
 # Number Guessing Game
 
 An interactive Python command-line game where players guess a randomly generated secret number.
@@ -31,6 +30,7 @@ An interactive Python command-line game where players guess a randomly generated
 │   └── number_guessing_game.py
 ├── tests/
 │   └── test_number_guessing_game.py
+├── game.py
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -43,8 +43,16 @@ An interactive Python command-line game where players guess a randomly generated
 
 ## Run the Game
 
+The main implementation can be run as a module:
+
 ```bash
 python -m src.number_guessing_game
+```
+
+The standalone version can also be run directly:
+
+```bash
+python game.py
 ```
 
 ## Run Automated Tests
